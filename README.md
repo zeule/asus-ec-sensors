@@ -13,6 +13,7 @@ the hwmon-next branch.
 ## Supported motherboards
 
  * MAXIMUS VI HERO
+ * MAXIMUS IX EXTREME
  * PRIME X470-PRO
  * PRIME X570-PRO
  * PRIME X670E-PRO WIFI
