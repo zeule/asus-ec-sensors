@@ -936,7 +936,6 @@ static const struct ec_board_info board_info_tuf_gaming_x670e_plus = {
 	.family = family_amd_600_series,
 };
 
-/* T_Sensor is at bank 0 register 0x35 on this board (T_SENSOR_ALT1) */
 static const struct ec_board_info board_info_tuf_gaming_x870_plus = {
 	.sensors = SENSOR_TEMP_CPU | SENSOR_TEMP_CPU_PACKAGE |
 		SENSOR_TEMP_MB | SENSOR_TEMP_VRM |
