@@ -840,7 +840,8 @@ static const struct ec_board_info board_info_strix_x670e_f_gaming_wifi = {
 
 static const struct ec_board_info board_info_strix_x670e_i_gaming_wifi = {
 	.sensors = SENSOR_TEMP_CPU | SENSOR_TEMP_CPU_PACKAGE |
-			SENSOR_TEMP_MB | SENSOR_TEMP_VRM,
+		SENSOR_TEMP_MB | SENSOR_TEMP_VRM |
+		SENSOR_TEMP_T_SENSOR_ALT1,
 	.mutex_path = ACPI_GLOBAL_LOCK_PSEUDO_PATH,
 	.family = family_amd_600_series,
 };
